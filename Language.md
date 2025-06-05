@@ -50,6 +50,15 @@ directionalLight(0, -1, 0.4, 0.7);
 ```
 <img src="https://github.com/user-attachments/assets/accf67be-92cb-436a-8c6f-2f9d533d41b4" alt="Alt Text" width="400" height="300">
 
+We also have the option to add point lights. This creates a bright yellow point light at position (2, 3, 1).
+
+```
+lightColor(255, 221, 140);
+pointLight(2.0, 3.0, 1.0, 0.5);
+```
+
+<img src="https://github.com/user-attachments/assets/1ece9c6e-1e98-4b9b-b241-08a31029428b" alt="Alt Text" width="400" height="300">
+
 # Colors
 
 # Combination Operations
