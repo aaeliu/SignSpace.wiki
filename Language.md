@@ -16,6 +16,7 @@ sphere(0, 2, 2, 1.5);
 cone(0, -1.5, 2, 1.0, 2);
 ```
 This creates a sphere centered at (0, 2, 2) with a radius of 1.5, and a cone centered at (0, -1.5, 2) with a radius of 1.0 and half-height of 2.
+
 <img src="https://github.com/user-attachments/assets/d49c74b8-4bd0-4646-979e-2ce47e000e07" alt="Alt Text" width="400" height="300">
 
 These are some very drab colors. Let's add some color to our shapes.
@@ -30,7 +31,7 @@ cone(0, -1.5, 2, 1.0, 2);
 
 This sort of reminds me of a strawberry ice cream cone--but the cone is upside down! We can fix this by rotating the cone 180 degrees about the Z-axis.
 
-<img src="https://github.com/user-attachments/assets/ac9fa804-c977-47d3-9f36-76df9c37b1bf" alt="Alt Text" width="400" height="300">
+<img src="https://github.com/user-attachments/assets/dcd862f5-bdfd-4956-beea-c00764e68dc2" alt="Alt Text" width="400" height="300">
 
 Yum! We're starting to get somewhere. You'll notice that the colors are still pretty dark--this is because we have no lighting in the scene. We'll fix this in the next section.
 
