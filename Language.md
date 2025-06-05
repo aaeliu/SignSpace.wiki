@@ -31,6 +31,12 @@ cone(0, -1.5, 2, 1.0, 2);
 
 This sort of reminds me of a strawberry ice cream cone--but the cone is upside down! We can fix this by rotating the cone 180 degrees about the Z-axis.
 
+```
+color(171, 127, 89);
+rotateZ(180);
+cone(0, -1.5, 2, 1.0, 2);
+```
+
 <img src="https://github.com/user-attachments/assets/dcd862f5-bdfd-4956-beea-c00764e68dc2" alt="Alt Text" width="400" height="300">
 
 Yum! We're starting to get somewhere. You'll notice that the colors are still pretty dark--this is because we have no lighting in the scene. We'll fix this in the next section.
