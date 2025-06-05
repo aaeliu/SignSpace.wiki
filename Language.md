@@ -43,6 +43,13 @@ Yum! We're starting to get somewhere. You'll notice that the colors are still pr
 
 ## Light
 
+It's a hot summer's day, so there should be a sun shining down overhead. The below code creates a directional light shining in the direction if (0, -1, 0.4)--note this is not a unit vector, but the program automatically takes care of converting this into one. The light has an intensity of 0.7.
+
+```
+directionalLight(0, -1, 0.4, 0.7);
+```
+<img src="https://github.com/user-attachments/assets/accf67be-92cb-436a-8c6f-2f9d533d41b4" alt="Alt Text" width="400" height="300">
+
 # Colors
 
 # Combination Operations
