@@ -61,8 +61,10 @@ pointLight(2.0, 3.0, 1.0, 0.5);
 # Colors
 
 # Combination Operations
+One of the cool things about working with SDFs is how you can smoothly combine shapes together.
 
 # Animation
+We have this static ice cream cone, but can we make it more interesting now by actually animating it? 
 
 # Custom Shapes
 
