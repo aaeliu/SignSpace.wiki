@@ -112,8 +112,9 @@ smoothSubtractionBegin();
 smoothSubtractionEnd();
 ```
 
-![image](https://github.com/user-attachments/assets/2a1864c6-1b0c-4cf9-96b6-fff57921655e)
+<img src="https://github.com/user-attachments/assets/2a1864c6-1b0c-4cf9-96b6-fff57921655e" alt="Alt Text" width="400" height="300">
 
+Yum!
 
 # Animation
 We have this static ice cream cone, but can we make it more interesting now by actually animating it? 
