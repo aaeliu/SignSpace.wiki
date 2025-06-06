@@ -81,7 +81,21 @@ smoothBlendFactor(0.4);
 
 <img src="https://github.com/user-attachments/assets/6c51f61d-c440-49c0-ac92-f6e37e9d111b" alt="Alt Text" width="400" height="300">
 
+Real life, like a scoop of ice cream, isn't always perfect. Let's make this scoop look a little more imperfect:
 
+```
+smoothBlendFactor(0.45);
+smoothUnionBegin();
+	sphere(0, 1.6, 2, 1.3);
+	sphere(0.8, 1.2, 1.1, 0.6);
+	sphere(-0.8, 1.2, 1.2, 0.8);
+	torus(0, 0.6, 2, 1.3, 0.5);
+smoothUnionEnd();
+```
+
+<img src="https://github.com/user-attachments/assets/ead3cf1e-01ee-4d5e-9384-e7d1e05fc9af" alt="Alt Text" width="400" height="300">
+
+What's the point of ice cream if no one's around to enjoy it?
 
 # Animation
 We have this static ice cream cone, but can we make it more interesting now by actually animating it? 
