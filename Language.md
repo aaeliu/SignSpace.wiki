@@ -95,7 +95,25 @@ smoothUnionEnd();
 
 <img src="https://github.com/user-attachments/assets/ead3cf1e-01ee-4d5e-9384-e7d1e05fc9af" alt="Alt Text" width="400" height="300">
 
-What's the point of ice cream if no one's around to enjoy it?
+What's the point of ice cream if no one's around to enjoy it? Let's take a few bites out of this delicious scoop.
+
+```
+smoothBlendFactor(0.3);
+smoothSubtractionBegin();
+	smoothBlendFactor(0.45);
+	smoothUnionBegin();
+		sphere(0, 1.6, 2, 1.3);
+		sphere(0.8, 1.2, 1.1, 0.6);
+		sphere(-0.8, 1.2, 1.2, 0.8);
+		torus(0, 0.6, 2, 1.3, 0.5);
+	smoothUnionEnd();
+	sphere(0.8, 2.8, 1.4, 1.2);
+	sphere(0.1, 3.0, 1.6, 0.7);
+smoothSubtractionEnd();
+```
+
+![image](https://github.com/user-attachments/assets/2a1864c6-1b0c-4cf9-96b6-fff57921655e)
+
 
 # Animation
 We have this static ice cream cone, but can we make it more interesting now by actually animating it? 
