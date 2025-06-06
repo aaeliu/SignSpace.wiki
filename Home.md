@@ -1,6 +1,6 @@
 ## Introduction
 
-SignSpace is a language for describing 3D scenes generated with SDF (signed distance field) primitives.
+SignSpace is a language for describing 3D scenes generated with SDF (signed distance field) primitives. It's built as an internal DSL in C++.
 
 ## Set Up
 
