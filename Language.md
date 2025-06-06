@@ -117,7 +117,7 @@ smoothSubtractionEnd();
 Yum! Although you can nest combination operations to create some really cool and interesting shapes, there are some limitations to using combination operations; namely, all primitives contained within must be the same color. SignSpace does not have support for color interpolation.
 
 # Animation
-We have this static ice cream cone, but we can make a slightly more interesting scene by adding animation! Almost every single parameter in SignSpace can be represented by a time-based expression rather than a constant number. For example, let's try 
+We have this static ice cream cone, but we can make a slightly more interesting scene by adding animation! Almost every single parameter in SignSpace can be represented by a time-based expression rather than a constant number. This can be done by substituting the keyword `time` in a numerical expression, where `time` is the duration, in seconds, elapsed since the start of the scene. For example, let's try making the ice cream bite bigger over time.
 
 # Custom Shapes
 
