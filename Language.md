@@ -58,10 +58,30 @@ pointLight(2.0, 3.0, 1.0, 0.5);
 ```
 <img src="https://github.com/user-attachments/assets/870070dc-5171-4188-8c8b-359cf1bff787" alt="Alt Text" width="400" height="300">
 
-# Colors
-
 # Combination Operations
-One of the cool things about working with SDFs is how you can smoothly combine shapes together.
+Let's try to make the shape of the ice cream scoop a little more realistic. I'll add a torus near the base of the scoop.
+
+<img src="https://github.com/user-attachments/assets/e6518ee2-1d52-4b09-a2eb-bb6a3c0cc573" alt="Alt Text" width="400" height="300">
+
+The part where the sphere and torus join make them seem a little disjoint, but we can fix this by combining them using a smooth union operator, as follows:
+
+```
+smoothUnionBegin();
+	sphere(0, 1.6, 2, 1.5);
+	torus(0, 0.6, 2, 1.3, 0.5);
+smoothUnionEnd();
+```
+<img src="https://github.com/user-attachments/assets/c1c26af0-bf6f-4b63-b185-fd114ad1c38f" alt="Alt Text" width="400" height="300">
+
+We can adjust the strength of the smooth blending
+
+```
+smoothBlendFactor(0.4);
+```
+
+<img src="https://github.com/user-attachments/assets/6c51f61d-c440-49c0-ac92-f6e37e9d111b" alt="Alt Text" width="400" height="300">
+
+
 
 # Animation
 We have this static ice cream cone, but can we make it more interesting now by actually animating it? 
