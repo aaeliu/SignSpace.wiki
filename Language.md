@@ -19,7 +19,7 @@ This creates a sphere centered at (0, 2, 2) with a radius of 1.5, and a cone cen
 
 <img src="https://github.com/user-attachments/assets/d49c74b8-4bd0-4646-979e-2ce47e000e07" alt="Alt Text" width="400" height="300">
 
-These are some very drab colors. Let's add some color to our shapes.
+These are some very drab colors. Let's add some color to our shapes. The color of a primitive is controlled by the most recent color() used.
 ```
 color(255, 199, 245);
 sphere(0, 2, 2, 1.5);
@@ -114,7 +114,7 @@ smoothSubtractionEnd();
 
 <img src="https://github.com/user-attachments/assets/2a1864c6-1b0c-4cf9-96b6-fff57921655e" alt="Alt Text" width="400" height="300">
 
-Yum!
+Yum! Although you can nest combination operations to create some really cool and interesting shapes, there are some limitations to using combination operations; namely, everything within must be the same color. SignSpace does not have support for color interpolation.
 
 # Animation
 We have this static ice cream cone, but can we make it more interesting now by actually animating it? 
