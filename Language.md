@@ -128,4 +128,32 @@ sphere(0.8, 2.8, 1.4, t);
 
 
 # Custom Shapes
+Users have the ability to define custom shapes. When you construct a custom shape, you want to construct it as if it were centered at the origin. This makes it easier to place multiple copies of it in the future and also allows the best performance of some optimizations. 
+
+Below is the code for the ice cream, updated to be represented as a custom shape. Note that we shifted back all the z-coordinates by 2 units to center the ice cream cone around the origin, and then when we place the cone with the shape() function, we set its transform to (0, 0, 2).
+
+```
+	createShapeBegin("ice cream");
+		color(255, 199, 245);
+		smoothBlendFactor(0.3);
+		smoothSubtractionBegin();
+			smoothBlendFactor(0.45);
+			smoothUnionBegin();
+				sphere(0, 1.6, 0, 1.3);
+				sphere(0.8, 1.2, -0.9, 0.6);
+				sphere(-0.8, 1.2, -0.8, 0.8);
+				torus(0, 0.6, 0, 1.3, 0.5);
+			smoothUnionEnd();
+			sphere(0.8, 2.8, -0.6, 0.4);
+			sphere(0.1, 3.0, -0.4, 0.7);
+		smoothSubtractionEnd();
+
+		color(171, 127, 89);
+		rotateZ(180);
+		cone(0, -1.5, 0, 1.0, 2);
+	createShapeEnd();
+
+	rotate(0, 0, 0);
+	shape("ice cream", 0, 0, 2);
+```
 
