@@ -156,4 +156,16 @@ Below is the code for the ice cream, updated to be represented as a custom shape
 	rotate(0, 0, 0);
 	shape("ice cream", 0, 0, 2);
 ```
+Look how easy it is to now paste multiple ice cream cones across our scene. Delicious!
+
+```
+	for (int i = 0; i < 4; i++) {
+		for (int j = 0; j < 4; j++) {
+			rotate(i * 45, j * 30, (i + j) * 10);
+			shape("ice cream", -8 + i * 5, -8 + j * 5, 35);
+		}
+	}
+```
+
+<img src="https://github.com/user-attachments/assets/a53eeeb9-9a3b-4877-ac0f-563299dc88f1" alt="Alt Text" width="400" height="300">
 
